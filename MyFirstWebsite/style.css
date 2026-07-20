@@ -1,0 +1,41 @@
+h1 {
+  color: blue;
+}
+
+h2 {
+  color: green;
+}
+
+p {
+  color: white;
+  background: grey;
+  margin: 0;
+}
+
+h3 {
+  color: purple;
+}
+
+ul {
+  color: pink;
+  background: teal;
+}
+
+ol {
+  color: orange;
+  background: black;
+}
+
+body {
+  font-size: 20px;
+  font-family: "Ravie";
+}
+
+img {
+  border: 5px solid black;
+  border-radius: 15px;
+}
+
+a {
+  color: red;
+}
